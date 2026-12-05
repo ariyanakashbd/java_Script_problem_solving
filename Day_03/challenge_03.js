@@ -14,3 +14,19 @@
 // - % operator দিয়ে Odd Number check করবে।
 // - একটি accumulator variable ব্যবহার করবে।
 // Hint: আগের Challenge-এ তুমি counter++ ব্যবহার করেছিলে। এবার Odd Number পেলে শুধু count বাড়াবে না, সংখ্যাটিকে accumulator-এর সঙ্গে যোগ করবে।
+
+let number = 20;
+
+ const sumOddNumbers = (number) =>{
+    let sum = 0
+    for(let i = 1; i <= number; i++){
+        if(i % 2 === 1){
+            sum = sum + i;
+        };
+
+    };
+    return sum;
+ };
+
+ console.log(sumOddNumbers(number));
+ 
