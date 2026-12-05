@@ -22,3 +22,17 @@ const countEvenNumbers = (number) =>{
 };
 console.log(countEvenNumbers(number));
 
+let unevenNumber = 75;
+
+const unevenNumbers = (unevenNumber) =>{
+    let conut = 0;
+    for(let i = 1; i <= unevenNumber; i++){
+        if(i % 2 === 1){
+            conut ++
+        };
+    };
+    return conut;
+};
+console.log(unevenNumbers(unevenNumber));
+
+
