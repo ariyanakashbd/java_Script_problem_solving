@@ -6,11 +6,11 @@
 // - console.log() দিয়ে প্রতিটি সংখ্যা print করতে হবে।
 // - return ব্যবহার করার প্রয়োজন নেই।
 
-function reverseCount(n) {
-    for(let i = n ; i >= 1; i--){
+function count(n){
+    for(let i = n; i >= 1; i--){
         console.log(i);
         
     };
 };
 
-reverseCount(100)
+count(50);
