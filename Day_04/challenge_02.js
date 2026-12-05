@@ -1,0 +1,11 @@
+// Problem: Count Positive Numbers in an Array
+
+// একটি countPositive(numbers) function তৈরি করো, যেটি Array-এর মধ্যে কতগুলো Positive Number আছে তা গণনা করে return করবে।
+// শর্ত:
+// - for loop ব্যবহার করবে।
+// - if condition ব্যবহার করবে।
+// - Counter variable ব্যবহার করবে।
+// - 0 Positive Number হিসেবে গণনা করা যাবে না।
+// Hint:
+
+// Positive Number check করার জন্য কোন comparison operator ব্যবহার করবে?

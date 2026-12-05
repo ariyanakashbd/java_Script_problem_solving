@@ -1,0 +1,9 @@
+// Problem: Count Negative Numbers in an Array
+
+// একটি countNegative(numbers) function তৈরি করো, যেটি Array-এর মধ্যে কতগুলো Negative Number আছে তা গণনা করে return করবে।
+// শর্ত:
+// - for loop ব্যবহার করবে।
+// - if condition ব্যবহার করবে।
+// - Counter variable ব্যবহার করবে।
+// - 0 Negative Number হিসেবে গণনা করা যাবে না।
+// Hint: আগের Challenge-এ Positive Number-এর জন্য > 0 ব্যবহার করেছিলে। এবার Negative Number-এর জন্য কোন operator ব্যবহার করবে?
