@@ -8,3 +8,17 @@
 // - if condition ব্যবহার করতে হবে।
 // - Even Number চেক করতে % operator ব্যবহার করবে।
 // - মোট Even Number-এর সংখ্যা return করবে।
+
+let number = 50;
+
+const countEvenNumbers = (number) =>{
+    let count = 0
+    for(let i = 1; i <= number; i++){
+        if(i % 2 === 0){
+            count ++
+        };
+    };
+    return count;
+};
+console.log(countEvenNumbers(number));
+
