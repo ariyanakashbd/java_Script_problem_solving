@@ -14,3 +14,17 @@
 // - % operator দিয়ে Odd Number চেক করবে।
 // - Counter variable ব্যবহার করবে।
 // Hint: Even Number-এর condition ছিল i % 2 === 0। এবার Odd Number-এর condition কী হবে, সেটা নিজে চিন্তা করো।
+
+let oddNamber = 50;
+
+const countOddNumbers = (oddNamber) =>{
+    let count = 0;
+    for(let i = 1; i <= oddNamber; i++){
+        if(i % 2 === 1){
+          count++
+        };
+    };
+    return count;
+};
+
+console.log(countOddNumbers(oddNamber));
