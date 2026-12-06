@@ -5,7 +5,7 @@
 // Rules:
 // 1. for loop ব্যবহার করবে।
 // 2. if condition ব্যবহার করবে।
-// 3. একটি numbers, target variable ব্যবহার করবে।
+// 3. একটি counter variable ব্যবহার করবে।
 // 4. filter() ব্যবহার করবে না।
 // 5. Function থেকে final count return করবে।
 // Hint:
@@ -13,12 +13,3 @@
 // - Loop দিয়ে প্রতিটি number check করবে।
 // - numbers[i] যদি target-এর সমান হয়, counter ১ বাড়াবে।
 // - Loop শেষ হলে counter return করবে।
-
-
-const  countNumber = (numbers, target) =>{
-    let counter = 0;
-    for(let i = 0; i < numbers.length; i++){
-
-    }
-
-}
